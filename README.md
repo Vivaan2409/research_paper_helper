@@ -1,6 +1,6 @@
-# 🚀 Researcify AI: Academic Research & Document Intelligence
+# 🚀 Research Paper Helper: Academic Research & Document Intelligence
 
-Researcify AI is a premium, SaaS-level AI assistant designed to automate the technical research and document generation process. It leverages a multi-agent orchestration layer (LangGraph) and a powerful RAG (Retrieval-Augmented Generation) pipeline to transform raw documents into professional, strategic reports.
+Research Paper Helper is a premium, SaaS-level AI assistant...
 
 ## ✨ Key Features
 - **🤖 Multi-Agent Orchestration**: Powered by LangGraph for stateful, human-in-the-loop (HITL) refinement.
